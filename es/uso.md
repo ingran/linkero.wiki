@@ -64,4 +64,4 @@ Para obtener el código de respuesta usando la librería request basta con no pa
 
 `get ('http://localhost:5000/todos', auth=("ruter106", "ruter106"))`
 
-Lo **errores 401** siempre implican accesos no autorizados en la API
+Los **errores 401** siempre implican accesos no autorizados en la API
